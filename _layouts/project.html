@@ -5,7 +5,22 @@ layout: default
 <h1>{{ page.title | escape }}</h1>
 {% if page.course or page.semester %}<p>{% if page.course %}{{ page.course | escape }}{% if page.semester %} · {% endif %}{% endif %}{{ page.semester | escape }}</p>{% endif %}
 
-{% if page.image %}
+{% if page.image and page.image_caption %}
+<figure class="figure d-block" style="margin: 0 0 1.5rem;">
+  <img
+    src="{{ page.image | relative_url }}"
+    alt="{{ page.imagealt | escape }}"
+    class="figure-img img-fluid rounded"
+    style="max-width: 100%; height: auto;"
+  />
+  <figcaption class="figure-caption">
+    {{ page.image_caption | escape }}
+    {% if page.image_credit and page.image_source %}
+      <a href="{{ page.image_source | escape }}">{{ page.image_credit | escape }}</a>
+    {% endif %}
+  </figcaption>
+</figure>
+{% elsif page.image %}
 <p>
   <img
     src="{{ page.image | relative_url }}"

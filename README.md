@@ -1,3 +1,16 @@
+# Matthew Heering’s MAE portfolio
+
+## Add a Fall 2026 project
+
+1. Copy `_templates/project.md` into `_projects/` and give it a short filename such as `heat-transfer-lab.md`. The filename determines its URL.
+2. Fill in the title, course, and project sections. Keep `semester: "Fall 2026"` to list it in the current semester section.
+3. Optionally add a cover image under `assets/images/`. Uncomment `image` and `imagealt` and enter the path and description. To link to a PDF saved under `assets/`, follow the link format in the Torque Wrench project.
+4. Build with `bundle install` and preview with `bundle exec jekyll serve`. To preview at the root instead of the existing GitHub Pages repository path, use `bundle exec jekyll serve --baseurl ""`.
+
+For a future term, change `current_semester` in `_config.yml` and update the semester in the template. Previous work will appear under Past projects. If deploying this copy under a different GitHub Pages repository, update `baseurl` in `_config.yml` to match.
+
+---
+
 # Portfolio Instructions
 
 This is a template for you to start building your professional portfolio. It is also part of your journey at MAE and will be reviewed, as needed, by your instructor and the Undergraduate Program Office.

@@ -1,5 +1,6 @@
 ---
 layout: project
+semester: "Fall 2025"
 title:  MAE 3270, Torque Wrench Design Project
 description: Ansys and CAD Project
 technologies: [Ansys, Autodesk Fusion, MATLAB]

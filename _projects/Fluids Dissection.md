@@ -1,5 +1,6 @@
 ---
 layout: project
+semester: "Fall 2025"
 title:  Fluid Mechanical Dissection of a Rocking Piston Air Compressor
 description: Fluid dynamic dissection and analysis
 technologies: [Anamometer,Visual Tachometer]

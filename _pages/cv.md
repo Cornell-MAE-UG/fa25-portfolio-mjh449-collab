@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Matthew Heering> - Curriculum Vitae
+title: CV
 permalink: /cv/
 ---
 ## Curriculum Vitae

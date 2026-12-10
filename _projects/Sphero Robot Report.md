@@ -1,5 +1,6 @@
 ---
 layout: project
+semester: "Fall 2025"
 title:  Sphero Robot Report
 description: System dynamical analysis
 technologies: [MATLAB]

@@ -1,0 +1,13 @@
+<ul class="project-gallery">
+  {% for project in include.projects %}
+    <li class="gallery-item">
+      <a href="{{ project.url | relative_url }}">
+        {% if project.image %}
+          <img src="{{ project.image | relative_url }}" alt="" loading="lazy">
+        {% endif %}
+        <h3>{{ project.title | escape }}</h3>
+        {% if project.course or project.semester %}<p>{% if project.course %}{{ project.course | escape }}{% if project.semester %} · {% endif %}{% endif %}{{ project.semester | escape }}</p>{% endif %}
+      </a>
+    </li>
+  {% endfor %}
+</ul>

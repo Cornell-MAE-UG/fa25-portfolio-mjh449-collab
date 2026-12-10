@@ -25,3 +25,58 @@ $color_scheme: '{{ site.color_scheme }}';
   z-index: 20;
   position: relative;
 }
+
+.semester {
+  margin-block: 2rem;
+}
+
+.semester-empty {
+  padding: 1rem 1.25rem;
+  border: 1px dashed #598392;
+  border-radius: 8px;
+}
+
+.project-gallery {
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+}
+
+.gallery-item {
+  max-width: none;
+  max-height: none;
+  text-align: left;
+}
+
+.gallery-item a {
+  display: block;
+  height: 100%;
+  border: 1px solid #adc2bc;
+  border-radius: 8px;
+  padding: 0.75rem;
+  color: inherit;
+  background: #fff;
+}
+
+.gallery-item a:hover h3,
+.gallery-item a:focus-visible h3 {
+  text-decoration: underline;
+}
+
+.gallery-item img {
+  height: 110px !important;
+  object-fit: cover;
+}
+
+.gallery-item h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.inline-image, .inline-image-l, .inline-image-r {
+  width: auto;
+  max-width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+}

@@ -12,6 +12,7 @@ title                    : Matthew Heering
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Matthew Heering
+current_semester         : "Fall 2026"
 description              : Matthew Heering - Projects and CV 
 baseurl                  : "/fa25-portfolio-mjh449-collab" # Set this to your repo name 
 

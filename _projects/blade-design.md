@@ -11,15 +11,15 @@ image_caption: "Final blade CAD. The 5.982-inch blade length and 1.343-inch axia
 
 ## Project overview
 
-Our team designed, 3D-printed, and tested a three-blade wind turbine rotor for Cornell’s Big Blue wind tunnel. The goal was to maximize average shaft power at a fixed **1,250 rpm** across a prescribed wind-speed distribution. The blades had to fit a shared hub and meet dimensional, speed, and brake-torque limits.
+For MAE 4272, our team was asked to design and 3D-print three blades for a small wind turbine, then test the assembled rotor in Cornell’s Big Blue wind tunnel. The assignment modeled a turbine that holds one rotor speed as the wind changes. Our goal was to maximize the average mechanical power delivered to the shaft at 1,250 rpm, weighted by how often each wind speed occurs in the specified wind distribution. Each blade had to fit a shared hub, stay within a 6-inch length limit and 2-inch axial clearance, and keep the rig within its speed and brake-torque limits.
 
 ## Design process
 
-We sized the taper and twist of a NACA 6409 airfoil and used a blade-element momentum model to predict rotor performance. Across three CAD iterations, we thickened the trailing edge so it could be printed, increased the root’s contact area with the hub, and added a fillet to reduce stress at the joint.
+We used a NACA 6409 airfoil and varied the blade width and twist from root to tip to suit the airflow at each section. We used a blade-element momentum model to predict shaft power. Across three CAD iterations, we thickened the trailing edge for 3D printing, increased the root’s contact area with the hub, and rounded the inside corner at the joint to reduce stress.
 
 ## Wind-tunnel testing and results
 
-At each wind speed, we stepped up the load on a magnetic particle brake and used measured rotor speed and calibrated brake torque to calculate shaft power. The rotor met the hardware limits and delivered **0.85 W at 5.21 m/s**, compared with **2.2 W predicted**. We estimated **0.54–0.66 W** across the prescribed wind distribution, below the **1.49 W** model target. Reduced lift at low Reynolds numbers was our leading explanation. For the next iteration, we would select an airfoil using data at the blade’s operating scale and repeat the tests with a consistent setup.
+In two wind-tunnel sessions, we increased the current to a magnetic particle brake in steps at each wind speed. We recorded wind speed, rotor speed, and brake current, then used the brake calibration to convert current to torque and calculate shaft power. We interpolated power at 1,250 rpm and weighted it across the specified wind distribution. The rotor met the hardware limits and delivered 0.85 W at 5.21 m/s, compared with 2.2 W predicted. Estimated average power was 0.54–0.66 W versus 1.49 W predicted. Reduced lift at the blades’ low Reynolds numbers was our leading explanation.
 
 <figure class="figure d-block" style="margin: 1.5rem 0;">
   <img
@@ -45,4 +45,4 @@ At each wind speed, we stepped up the load on a magnetic particle brake and used
 
 ## My contribution
 
-I co-authored our team’s final report, which documents the blade design, the wind-tunnel tests, and the difference between predicted and measured power.
+I worked on the aerodynamic theory behind our blade design and helped develop the wind-tunnel test procedure. I also ran tests on the blades and recorded the data our team used to evaluate rotor performance.

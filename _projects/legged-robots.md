@@ -3,9 +3,7 @@ layout: project
 title: "Legged Robots Final Project"
 semester: "Fall 2026"
 permalink: /projects/legged-robots/
-image: "/assets/legged-robots/cover.jpg"
-imagealt: "Side view of a Unitree Go2 walking with a payload strapped to its back."
-image_caption: "The Unitree Go2 carrying a payload during hardware testing."
+thumbnail: "/assets/legged-robots/cover.jpg"
 ---
 
 ## Final video
